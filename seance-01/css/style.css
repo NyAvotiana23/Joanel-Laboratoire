@@ -1,0 +1,36 @@
+/* Couleurs ITU */
+:root {
+  --bs-primary: #222E76;
+  --bs-primary-rgb: 34, 46, 118;
+  --bs-success: #76B729;
+  --bs-success-rgb: 118, 183, 41;
+  --bs-link-color: #222E76;
+  --bs-link-color-rgb: 34, 46, 118;
+  --bs-link-hover-color: #1D2764;
+  --bs-link-hover-color-rgb: 29, 39, 100;
+}
+
+/* Bouton plein : « Enregistrer le prêt », « Emprunter » */
+.btn-primary {
+  --bs-btn-bg: #222E76;
+  --bs-btn-border-color: #222E76;
+  --bs-btn-hover-bg: #1D2764;
+  --bs-btn-hover-border-color: #1D2764;
+  --bs-btn-active-bg: #1D2764;
+  --bs-btn-active-border-color: #1D2764;
+}
+
+/* Bouton contour : « Voir » */
+.btn-outline-primary {
+  --bs-btn-color: #222E76;
+  --bs-btn-border-color: #222E76;
+  --bs-btn-hover-bg: #222E76;
+  --bs-btn-hover-border-color: #222E76;
+  --bs-btn-active-bg: #222E76;
+  --bs-btn-active-border-color: #222E76;
+}
+
+/* Texte noir sur le vert, plus lisible que le blanc */
+.text-bg-success {
+  color: #000 !important;
+}
